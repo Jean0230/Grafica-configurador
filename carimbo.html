@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+<meta charset="UTF-8">
+<title>Personalizar Carimbo</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+<h1>Monte seu Carimbo</h1>
+
+<div class="container">
+
+<label>Linha 1</label>
+<input id="linha1" onkeyup="atualizarCarimbo()" placeholder="Digite a primeira linha">
+<select id="fonte1" onchange="atualizarCarimbo()">
+<option value="Arial">Arial</option>
+<option value="Helvetica">Helvetica</option>
+<option value="Courier New">Courier</option>
+<option value="Calibri">Calibri</option>
+<option value="Segoe Print">Segoe Print</option>
+<option value="Disney">Disney Dreams</option>
+<option value="Waltograph">Waltograph</option>
+</select>
+
+<label>Linha 2</label>
+<input id="linha2" onkeyup="atualizarCarimbo()" placeholder="Digite a segunda linha">
+<select id="fonte2" onchange="atualizarCarimbo()">
+<option value="Arial">Arial</option>
+<option value="Helvetica">Helvetica</option>
+<option value="Courier New">Courier</option>
+<option value="Calibri">Calibri</option>
+<option value="Segoe Print">Segoe Print</option>
+<option value="Disney">Disney Dreams</option>
+<option value="Waltograph">Waltograph</option>
+</select>
+
+<label>Linha 3</label>
+<input id="linha3" onkeyup="atualizarCarimbo()" placeholder="Digite a terceira linha">
+<select id="fonte3" onchange="atualizarCarimbo()">
+<option value="Arial">Arial</option>
+<option value="Helvetica">Helvetica</option>
+<option value="Courier New">Courier</option>
+<option value="Calibri">Calibri</option>
+<option value="Segoe Print">Segoe Print</option>
+<option value="Disney">Disney Dreams</option>
+<option value="Waltograph">Waltograph</option>
+</select>
+
+<label><p>Tamanho do Carimbo</p> </label>
+
+<select id="tamanho">
+<option value="38x14">38x14 mm</option>
+<option value="47x18">47x18 mm</option>
+<option value="58x22">58x22 mm</option>
+</select>
+
+<div class="preview">
+
+<div id="carimbo"></div>
+
+</div>
+
+
+<button onclick="baixarCarimbo()">
+Baixar imagem do carimbo
+</button>
+
+<button onclick="enviarWhats()">
+Pedir Orçamento
+</button>
+
+</div>
+
+
+<script src="https://html2canvas.hertzen.com/dist/html2canvas.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+
+</html>

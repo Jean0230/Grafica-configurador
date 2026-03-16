@@ -1,0 +1,161 @@
+body{
+
+font-family: Arial;
+margin:0;
+background:#f4f4f4;
+
+}
+
+header{
+
+background:#111;
+color:white;
+padding:20px;
+display:flex;
+justify-content:space-between;
+align-items:center;
+
+}
+
+nav a{
+
+color:white;
+margin-left:20px;
+text-decoration:none;
+font-weight:bold;
+
+}
+
+.produtos{
+
+padding:40px;
+text-align:center;
+
+}
+
+.grid{
+
+display:flex;
+gap:30px;
+justify-content:center;
+flex-wrap:wrap;
+
+}
+
+.produto{
+
+background:white;
+padding:20px;
+border-radius:10px;
+width:250px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.produto img{
+
+width:100%;
+border-radius:5px;
+
+}
+
+button{
+
+margin-top:10px;
+padding:10px;
+background:#25D366;
+border:none;
+color:white;
+cursor:pointer;
+border-radius:5px;
+
+}
+
+footer{
+
+text-align:center;
+padding:20px;
+background:#111;
+color:white;
+margin-top:40px;}
+
+/* AREA DO EDITOR DE CARIMBO */
+
+.container{
+
+max-width:500px;
+margin:40px auto;
+background:white;
+padding:30px;
+border-radius:10px;
+box-shadow:0 0 10px rgba(0,0,0,0.1);
+
+}
+
+.container input{
+
+width:100%;
+padding:10px;
+margin:10px 0;
+
+}
+
+.preview{
+
+margin-top:20px;
+text-align:center;
+
+}
+
+#carimbo{
+
+border:4px solid black;
+width:260px;
+height:120px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+font-weight:bold;
+
+margin-top:20px;
+
+}
+
+#carimbo {
+border:4px solid black;
+width:260px;
+min-height:120px;
+
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+
+text-align:center;
+font-weight:bold;
+font-size:20px;
+
+margin:20px auto;
+padding:10px;
+
+}
+
+@font-face{
+font-family: "Disney";
+src:url("fonts/Disney\ Dreams.otf")format("opentype")
+
+}
+
+@font-face{
+font-family: "Waltograph";
+src: url("fonts/waltograph42.otf") format("opentype");
+}
+
+@font-face{
+font-family: "Waltograph";
+src: url("fonts/Helvetica.ttf')format("opentype");
+}
